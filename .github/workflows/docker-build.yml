@@ -80,6 +80,8 @@ jobs:
 
       - name: Build and push Docker image
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
+        env:
+          DOCKER_BUILD_RECORD_RETENTION_DAYS: 3
         with:
           context: .
           platforms: linux/amd64,linux/arm64
@@ -100,6 +102,7 @@ jobs:
           image: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:${{ steps.meta.outputs.version }}
           format: spdx-json
           output-file: sbom.spdx.json
+          upload-artifact: false
 
       - name: Upload SBOM
         if: github.event_name != 'pull_request'
@@ -107,6 +110,7 @@ jobs:
         with:
           name: sbom
           path: sbom.spdx.json
+          retention-days: 3
 
   security-scan:
     needs: build
