@@ -27,7 +27,7 @@
 | Concurrency | `lock` hash with a 120 s stale takeover, so the cron and a menu click cannot publish at once. |
 | Tests | 42 Vitest tests in 5 files: render, FR-7/FR-8 correlation, settings, Redis store (`@devvit/test` harness), publish cycle, golden parity. |
 | Parity | `devvit/test/parity/golden.md` is produced by `python_render.py`, which runs the fixture through the unmodified Python functions. CI regenerates it with uv and diffs it, and the TS pipeline must equal it byte for byte. |
-| CI | `.github/workflows/devvit.yml` on the org `hetzner` runner: `npm ci`, type-check, test, build, Python golden check. |
+| CI | `.github/workflows/devvit.yml` on GitHub-hosted `ubuntu-latest` (public repo): `npm ci`, type-check, test, build, Python golden check. |
 
 ## Deliberate differences from Python
 
