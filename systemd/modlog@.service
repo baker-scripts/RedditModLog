@@ -12,6 +12,8 @@ WorkingDirectory=/opt/RedditModLog
 
 # Environment file for credentials (optional)
 EnvironmentFile=-/etc/redditmodlog/%i.env
+Environment="DATABASE_PATH=/etc/redditmodlog/modlog.db"
+Environment="LOGS_DIR=/var/log/redditmodlog"
 
 # Use config file specific to this subreddit
 ExecStart=/opt/.venv/redditbot/bin/python /opt/RedditModLog/modlog_wiki_publisher.py \
@@ -27,9 +29,9 @@ StartLimitBurst=3
 # Security hardening
 NoNewPrivileges=true
 PrivateTmp=true
-ProtectSystem=strict
+ProtectSystem=false
 ProtectHome=true
-ReadWritePaths=/opt/RedditModLog/data /var/log/redditmodlog
+ReadWritePaths=/etc/redditmodlog /var/log/redditmodlog
 
 # Resource limits
 MemoryMax=256M

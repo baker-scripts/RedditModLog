@@ -153,7 +153,7 @@ sudo systemctl enable --now modlog@<subreddit>
 tail -f /var/log/redditmodlog/<subreddit>.log
 ```
 
-`install.sh` creates the `modlogbot` user, `/etc/redditmodlog`, `/var/log/redditmodlog`, `/opt/RedditModLog/data`, and a daily logrotate rule (30 files, 100 MB max). Per-instance credentials can go in `/etc/redditmodlog/<subreddit>.env`. The unit sets `ProtectSystem=strict` and allows writes only to `/opt/RedditModLog/data` and `/var/log/redditmodlog`, so set `DATABASE_PATH=/opt/RedditModLog/data/modlog.db` and `LOGS_DIR=/var/log/redditmodlog` in that env file. Limits: 256 MB memory and 25% CPU.
+`install.sh` creates the `modlogbot` user, `/etc/redditmodlog`, `/var/log/redditmodlog`, `/opt/RedditModLog/data`, and a daily logrotate rule (30 files, 100 MB max). Per-instance credentials can go in `/etc/redditmodlog/<subreddit>.env`. The unit sets `ProtectSystem=false`, allows writes to `/etc/redditmodlog` and `/var/log/redditmodlog`, and sets `DATABASE_PATH=/etc/redditmodlog/modlog.db` and `LOGS_DIR=/var/log/redditmodlog`. Limits: 256 MB memory and 25% CPU.
 
 ## Troubleshooting
 
