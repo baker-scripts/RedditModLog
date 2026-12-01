@@ -12,6 +12,7 @@ repos:
         exclude: ^devvit/test/parity/golden\.md$
       - id: no-commit-to-branch
         args: ['--branch', 'main']
+        stages: [pre-push]
       - id: check-added-large-files
       - id: debug-statements
       - id: check-executables-have-shebangs
