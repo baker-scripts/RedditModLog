@@ -164,6 +164,14 @@ tail -f /var/log/redditmodlog/<subreddit>.log
 | Rate limiting | Raise `--interval` and lower `--batch-size` |
 | Database grows | Lower `--retention-days` |
 
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks run lint, format, and type checks, matching CI.
+- Push hooks run the tests, matching CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
 ## Contributing
 
 Issues and pull requests welcome. See the [contributing guidelines](https://github.com/baker-scripts/.github/blob/main/CONTRIBUTING.md) and [open an issue](https://github.com/baker-scripts/RedditModLog/issues) to discuss larger changes. Include test runs and changes to CLI help output.
