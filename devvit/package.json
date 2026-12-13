@@ -33,6 +33,7 @@
   "overrides": {
     "minimatch": "11.0.10",
     "image-size": "2.0.3",
+    "protobufjs": "7.6.6",
     "tmp": "0.2.7",
     "@devvit/cli": {
       "js-yaml": "4.3.3"
