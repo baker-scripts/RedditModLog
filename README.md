@@ -130,7 +130,7 @@ Comments show comment IDs and posts show post IDs. Pipe characters in reasons ar
 
 ## Docker image
 
-`ghcr.io/baker-scripts/redditmodlog`, built for `linux/amd64` and `linux/arm64` on pushes to `main` and `develop` and on `v*` tags. Only a `v*` tag moves the version tags.
+`ghcr.io/baker-scripts/redditmodlog`, built for `linux/amd64` and `linux/arm64` on pushes to `main`, `develop`, and `feature/docker-*` branches and on `v*` tags. Only a `v*` tag moves the version tags.
 
 | Tag | Tracks |
 | --- | --- |
