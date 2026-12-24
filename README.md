@@ -80,7 +80,7 @@ Reddit credentials live under a `reddit` object in `config.json` (`client_id`, `
 | | | `LOGS_DIR` | `logs` (`/config/logs` in Docker); created at startup | |
 | | | `PUID`, `PGID` (Docker only) | 1000 | |
 
-The app refuses to start when `anonymize_moderators` is `false`: moderator names are replaced with `AutoModerator` or `HumanModerator`. The `database_path` and `display_format` keys in `config_template.json` are not read by the code; use `DATABASE_PATH`.
+The app refuses to start when `anonymize_moderators` is `false`: moderator names are replaced with `AutoModerator` or `HumanModerator`. The `database_path`, `display_format`, and `wiki_display_days` keys in `config_template.json` are not read by the code. Set the database path with `DATABASE_PATH`.
 
 `docker-compose.yml` sets its own defaults for `RETENTION_DAYS` (30), `BATCH_SIZE` (100), and `UPDATE_INTERVAL` (300).
 
@@ -130,7 +130,7 @@ Comments show comment IDs and posts show post IDs. Pipe characters in reasons ar
 
 ## Docker image
 
-`ghcr.io/baker-scripts/redditmodlog`, built for `linux/amd64` and `linux/arm64` on a tag push.
+`ghcr.io/baker-scripts/redditmodlog`, built for `linux/amd64` and `linux/arm64` on pushes to `main` and `develop` and on `v*` tags. Only a `v*` tag moves the version tags.
 
 | Tag | Tracks |
 | --- | --- |
