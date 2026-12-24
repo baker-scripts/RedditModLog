@@ -8,7 +8,7 @@ I have all the grounding I need from the requirements and research docs. Writing
 | Status | Draft for build |
 | Date | 2026-06-23 |
 | Target | Devvit Web (`@devvit/web/server`, `@devvit/reddit`, `@devvit/redis`), TypeScript/Node serverless |
-| Code root | `/mnt/data/_development/RedditModLog/devvit/` |
+| Code root | `devvit/` |
 | Branch | `feat/devvit-migration` |
 | Source of truth (legacy) | `modlog_wiki_publisher.py` (read-only reference; DO NOT modify) |
 

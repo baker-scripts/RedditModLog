@@ -196,7 +196,7 @@ Types: `string`, `boolean`, `number`, `select` (single), `multiSelect`. Optional
 - **Recommended stack:** cron `*/10` publish job (primary) + optional `onModAction` ingest fast-path; menu actions (moderator) for "publish now" / config; no webview/custom post; `--public` publish for App Directory listing.
 - **Invariants to bake into code (not settings):** `anonymize_moderators=true`, never-link-profiles, 512KB cap, email-censor.
 
-Relevant local files: existing reference at `/mnt/data/_development/RedditModLog/modlog_wiki_publisher.py` (do not modify); new code target `/mnt/data/_development/RedditModLog/devvit/`.
+Relevant local files: existing reference at `modlog_wiki_publisher.py` (do not modify); new code target `devvit/`.
 
 Sources:
 - [Devvit launch guide (publish/review)](https://github.com/reddit/devvit-docs/blob/main/docs/guides/launch/launch-guide.md)

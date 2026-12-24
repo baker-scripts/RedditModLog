@@ -10,9 +10,9 @@ I have all the grounding I need. All primitives are confirmed: `getModerationLog
 | Author role | Product Owner / Business Analyst |
 | Status | Draft for review |
 | Date | 2026-06-23 |
-| Source of truth (current) | `/mnt/data/_development/RedditModLog/modlog_wiki_publisher.py` (1725 LOC, PRAW) |
+| Source of truth (current) | `modlog_wiki_publisher.py` (1725 LOC, PRAW) |
 | Target platform | Reddit Developer Platform (Devvit, TypeScript/Node, serverless) |
-| Target code location | `/mnt/data/_development/RedditModLog/devvit/` |
+| Target code location | `devvit/` |
 | Branch | `feat/devvit-migration` |
 | Devvit API version referenced | `@devvit/public-api` v0.13.x (verified via `reddit/devvit` + `reddit/devvit-docs`) |
 
@@ -236,4 +236,4 @@ The MVP is shippable when **all** of the following hold:
 | (new) low-latency updates | `onModAction` trigger | docs `capabilities/server/triggers.mdx` |
 | CLI/env/JSON config | `devvit.json` settings, scopes `global`/`subreddit`, types string/boolean/select/multiSelect, secrets via `isSecret` | docs `capabilities/server/settings-and-secrets.mdx` |
 
-Relevant file paths: existing app `/mnt/data/_development/RedditModLog/modlog_wiki_publisher.py` (read-only, do not modify); existing config template `/mnt/data/_development/RedditModLog/config_template.json`; target Devvit code root `/mnt/data/_development/RedditModLog/devvit/` (to be created; a `devvit-migration/` directory currently exists at repo root).
+Relevant file paths: existing app `modlog_wiki_publisher.py` (read-only, do not modify); existing config template `config_template.json`; target Devvit code root `devvit/` (to be created; a `devvit-migration/` directory currently exists at repo root).

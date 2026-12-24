@@ -36,7 +36,7 @@ CLI args > Environment variables > JSON config file
 
 ## Docker
 Image: `ghcr.io/baker-scripts/redditmodlog`
-Tags: `:1`, `:1.4`, `:1.4.x`, `:latest`
+Tags: `:1`, `:<major>.<minor>`, `:<version>`, `:latest`
 Uses s6-overlay for init, PUID/PGID user management.
 
 ## Git Workflow
