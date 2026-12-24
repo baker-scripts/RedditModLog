@@ -98,7 +98,7 @@ repos:
         language: system
         entry: >-
           bash -c 'cd devvit && npm ci --no-fund --no-audit && npm run type-check && npm test && npm run build
-          && uv run --no-project --python 3.13 --with praw==8.0.3 python -I test/parity/python_render.py test/parity/fixture.json "$(git rev-parse --show-toplevel)" | diff -u test/parity/golden.md -'
+          && uv run --no-project --python 3.13 --with praw==8.0.3 python -I test/parity/python_render.py test/parity/fixture.json "$(dirname "$PWD")" | diff -u test/parity/golden.md -'
         pass_filenames: false
         files: ^devvit/
         stages: [pre-push]
