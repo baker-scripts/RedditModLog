@@ -17,8 +17,8 @@
     "node": ">=24.0.0"
   },
   "dependencies": {
-    "@devvit/start": "0.14.8",
-    "@devvit/web": "0.14.8",
+    "@devvit/start": "0.15.9",
+    "@devvit/web": "0.15.9",
     "@hono/node-server": "2.1.13",
     "devvit": "1.0.0",
     "hono": "4.13.28"

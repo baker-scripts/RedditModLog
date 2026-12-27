@@ -6,7 +6,7 @@
 | Date | 2026-10-20 |
 | Branch | `feat/devvit-web` |
 | App name | `autowikimod` (`devvit/devvit.json`) |
-| Code root | `devvit/` (`@devvit/web` 0.14.8, Hono server, `@devvit/start` vite build to `dist/server/index.cjs`) |
+| Code root | `devvit/` (`@devvit/web` 0.15.9, Hono server, `@devvit/start` vite build to `dist/server/index.cjs`) |
 | Legacy source | `modlog_wiki_publisher.py` (unchanged; the parity reference) |
 
 ## Done
