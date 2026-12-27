@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Inlined house Renovate config — self-contained, public presets only.",
+  "description": "Inlined house Renovate config — self-contained, public presets only. platformAutomerge is false because GitHub auto-merge waits only for required checks, and the path-filtered Devvit app workflow is not one; Renovate itself waits for every check.",
   "extends": [
     "config:best-practices",
     "github>baker-scripts/.github:renovate-automerge",
@@ -22,6 +22,7 @@
   "separateMajorMinor": true,
   "separateMinorPatch": false,
   "automerge": false,
+  "platformAutomerge": false,
   "rebaseWhen": "behind-base-branch",
   "branchPrefix": "renovate/",
   "ignoreDeps": [],
@@ -50,6 +51,17 @@
       "groupSlug": "github-actions",
       "semanticCommitType": "chore",
       "automerge": true
+    },
+    {
+      "description": "Keep all @devvit packages on one version: a mixed set installs two copies of @devvit/server and the request context is lost",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@devvit/**"
+      ],
+      "groupName": "devvit",
+      "groupSlug": "devvit"
     }
   ],
   "lockFileMaintenance": {
