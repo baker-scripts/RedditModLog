@@ -2,8 +2,8 @@
 
 | Field | Value |
 | --- | --- |
-| Status | Supported runtime. 0.0.3 published unlisted and installed on r/OpenSignups (page `modlog-devvit`). The Python container is being retired at cutover; its wiki page was archived to `modlog-archive` first. |
-| Date | 2026-10-20 |
+| Status | Supported runtime. 0.0.3 published unlisted and installed on r/OpenSignups. It has published the production page, `modlog`, since about 2026-11-11. The Python container is retired; its wiki page was archived to `modlog-archive` first. |
+| Date | 2026-12-26 |
 | Branch | `feat/devvit-web` |
 | App name | `autowikimod` (`devvit/devvit.json`) |
 | Code root | `devvit/` (`@devvit/web` 0.15.9, Hono server, `@devvit/start` vite build to `dist/server/index.cjs`) |
@@ -50,11 +50,9 @@
 | FR-8 | Approvals with no prior Reddit/AutoModerator removal are left out, as in Python. |
 | History | The first run reads the last 500 mod-log entries only, so the page starts at 2026-09-05. The Python page went back to 2026-07-15. |
 
-## Production cutover (open)
+## Production cutover (done)
 
-1. In the r/OpenSignups app settings, set the wiki page to `modlog` and days kept to 365.
-2. Run "Publish now" from the subreddit menu and check the `modlog` page revision author is `autowikimod`.
-3. Keep `modlog-devvit` as an archive, or delete it.
+The app moved to the `modlog` page on or about 2026-11-11. `modlog-devvit` stops there and stays as an archive.
 
 ## Needs a live playtest (items 1-4 and 7 now pass on r/OpenSignups)
 
@@ -83,5 +81,5 @@ Typed and unit-tested offline, but not yet run on Reddit:
 ## Open after playtest
 
 - Public listing (`devvit publish --public`) if other subreddits will install it.
-- Remove the Python daemon and Docker image once the Devvit page has run in place of `modlog`.
+- Remove the Python daemon and Docker image from the repo. The Devvit page now runs in place of `modlog`.
 - `devvit-migration/docs/01..04` describe the classic-model design. They are kept for history, and this file reflects the current design.
