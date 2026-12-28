@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "engines": {
-    "node": ">=24.24.0"
+    "node": ">=26.15.1"
   },
   "dependencies": {
     "@devvit/start": "0.15.9",
@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@devvit/test": "0.15.9",
-    "@types/node": "24.19.5",
+    "@types/node": "26.6.12",
     "devvit": "0.15.9",
     "typescript": "7.1.2",
     "vite": "8.4.6",
