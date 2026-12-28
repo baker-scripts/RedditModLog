@@ -63,6 +63,14 @@
       ],
       "groupName": "devvit",
       "groupSlug": "devvit"
+    },
+    {
+      "description": "Hold Node at major 24 or lower: Reddit's Devvit build tools still target Node 22 (operator 2026-12-28)",
+      "matchDepNames": [
+        "node",
+        "@types/node"
+      ],
+      "allowedVersions": "<25"
     }
   ],
   "lockFileMaintenance": {
