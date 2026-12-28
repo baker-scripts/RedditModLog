@@ -53,12 +53,13 @@
       "automerge": true
     },
     {
-      "description": "Keep all @devvit packages on one version: a mixed set installs two copies of @devvit/server and the request context is lost",
+      "description": "Keep all @devvit packages on one version: a mixed set installs two copies of @devvit/server and the request context is lost. The unscoped devvit CLI follows them; devvit@1.0.0 is an empty deprecated stub",
       "matchManagers": [
         "npm"
       ],
       "matchPackageNames": [
-        "@devvit/**"
+        "@devvit/**",
+        "devvit"
       ],
       "groupName": "devvit",
       "groupSlug": "devvit"

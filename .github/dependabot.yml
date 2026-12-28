@@ -45,3 +45,12 @@ updates:
     labels:
       - dependencies
       - docker
+  # Security updates only (Renovate does version updates); devvit@1.0.0 is an empty stub with no binary.
+  - package-ecosystem: npm
+    directory: /devvit
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    ignore:
+      - dependency-name: devvit
+        versions: ["1.0.0"]
