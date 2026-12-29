@@ -33,7 +33,7 @@
   "overrides": {
     "minimatch": "11.0.27",
     "image-size": "2.4.0",
-    "protobufjs": "7.6.6",
+    "protobufjs": "8.8.1",
     "tmp": "0.2.7",
     "jsdom": {
       "parse5": "8.1.1"
