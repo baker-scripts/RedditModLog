@@ -71,6 +71,16 @@
         "@types/node"
       ],
       "allowedVersions": "<25"
+    },
+    {
+      "description": "Hold protobufjs below 8: @devvit/protos still pins 7.6.6 exactly (operator 2026-12-29)",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "protobufjs"
+      ],
+      "allowedVersions": "<8"
     }
   ],
   "lockFileMaintenance": {
